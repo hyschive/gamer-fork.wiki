@@ -11,6 +11,7 @@
 * [[ Runtime Parameters | Runtime-Parameters ]]
 * [[ MPI and OpenMP | MPI-and-OpenMP ]]
 * [[ GPU | GPU ]]
+* [[ Initial Conditions | Initial-Conditions ]]
 * [[ Physics Modules | Physics-Modules ]]
 * [[ Outputs | Outputs ]]
 * [[ Simulation Logs | Simulation-Logs ]]
@@ -27,6 +28,7 @@
 **Developer Guide**
    * [[ Adding Parameters | Adding-Parameters ]]
    * [[ AMR Structure | AMR-Structure ]]
+   * [[ Configure.py | Configure.py ]]
    * [[ ELBDM Hybrid Scheme | ELBDM-Hybrid-Scheme ]]
    * [[ ELBDM Spectral Solver | ELBDM-Spectral-Solver ]]
    * [[ ELBDM Spectral Interpolation | ELBDM-Spectral-Interpolation ]]
