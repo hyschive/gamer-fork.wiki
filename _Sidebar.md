@@ -28,7 +28,6 @@
 **Developer Guide**
    * [[ Adding Parameters | Adding-Parameters ]]
    * [[ AMR Structure | AMR-Structure ]]
-   * [[ Configure.py | Configure.py ]]
    * [[ ELBDM Hybrid Scheme | ELBDM-Hybrid-Scheme ]]
    * [[ ELBDM Spectral Solver | ELBDM-Spectral-Solver ]]
    * [[ ELBDM Spectral Interpolation | ELBDM-Spectral-Interpolation ]]

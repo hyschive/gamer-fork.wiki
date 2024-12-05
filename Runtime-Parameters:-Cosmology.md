@@ -2,7 +2,7 @@
 ## Compilation Options
 
 Related options:
-[[--comoving | Installation:-Generate-Makefile#--comoving]] &nbsp;
+[[COMOVING | Installation: Simulation-Options#COMOVING]] &nbsp;
 
 ## Runtime Parameters
 
