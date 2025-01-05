@@ -7,6 +7,8 @@ Parameters described on this page:
 [END_T](#END_T), &nbsp;
 [END_STEP](#END_STEP), &nbsp;
 [TESTPROB_ID](#TESTPROB_ID) &nbsp;
+[TEST](#TEST) &nbsp;
+[TEST2](#TEST2) &nbsp;
 
 Other related parameters: none
 
@@ -84,6 +86,13 @@ Test problem ID. See [[Test Problems]] for details. It currently supports
 * #### `TEST` &ensp; (&#8805;0) &ensp; [0]
     * **Description:**
 For testing purposes.
+    * **Restriction:**
+
+
+<a name="TEST2"></a>
+* #### `TEST2` &ensp; (&#8805;0) &ensp; [3]
+    * **Description:**
+For testing purposes 2.
     * **Restriction:**
 
 
