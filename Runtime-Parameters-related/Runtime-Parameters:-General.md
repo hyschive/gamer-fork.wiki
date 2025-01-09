@@ -7,6 +7,7 @@ Parameters described on this page:
 [END_T](#END_T), &nbsp;
 [END_STEP](#END_STEP), &nbsp;
 [TESTPROB_ID](#TESTPROB_ID) &nbsp;
+[TEST3](#TEST3) &nbsp;
 
 Other related parameters: none
 
@@ -76,6 +77,13 @@ Test problem ID. See [[Test Problems]] for details. It currently supports
         * 7: spherical collapse [HYDRO + GRAVITY + COMOVING]
         * 8: Kelvin Helmholtz instability [HYDRO]
         * 9: Riemann problems [HYDRO]
+        * ...
+    * **Restriction:**
+
+<a name="TEST3"></a>
+* #### `TEST3` &ensp; (&#8805;0) &ensp; [0]
+    * **Description:**
+Test Test Test3
         * ...
     * **Restriction:**
 
