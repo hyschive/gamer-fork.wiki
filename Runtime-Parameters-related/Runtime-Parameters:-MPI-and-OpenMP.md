@@ -5,7 +5,6 @@ Parameters described on this page:
 [LB_INPUT__PAR_WEIGHT](#LB_INPUT__PAR_WEIGHT), &nbsp;
 [OPT__RECORD_LOAD_BALANCE](#OPT__RECORD_LOAD_BALANCE), &nbsp;
 [OPT__MINIMIZE_MPI_BARRIER](#OPT__MINIMIZE_MPI_BARRIER) &nbsp;
-[TEST4](#TEST4) &nbsp;
 
 
 Parameters below are shown in the format: &ensp; **`Name` &ensp; (Valid Values) &ensp; [Default Value]**
@@ -81,12 +80,6 @@ set [[PAR_IMPROVE_ACC | Runtime Parameters:-Particles#PAR_IMPROVE_ACC]]=1.
 [[OPT__TIMING_BALANCE | Runtime Parameters:-Miscellaneous#OPT__TIMING_BALANCE]]
 must be disabled. In addition, it is currently recommended to disable
 [[AUTO_REDUCE_DT | Runtime Parameters:-Timestep#AUTO_REDUCE_DT]].
-
-<a name="TEST4"></a>
-* #### `TEST4` &ensp; (0=off, 1=on) &ensp; [0]
-    * **Description:**
-Test Test Test 4
-    * **Restriction:**
 
 
 ## Remarks
