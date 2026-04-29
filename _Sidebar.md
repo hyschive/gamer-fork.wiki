@@ -21,6 +21,7 @@
    * [[Input__Note | Running-the-Code#taking-notes]]
 * [[MPI and OpenMP | MPI-and-OpenMP]]
 * [[GPU | GPU]]
+* [[Units | Units]]
 * [[Physics Modules | Physics-Modules]]
    * [[Hydro | Hydro]]
    * [[ELBDM | ELBDM]]
