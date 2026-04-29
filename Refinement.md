@@ -11,8 +11,8 @@ It only takes three steps to enable AMR:
 [[Input__Flag_{} | [Runtime-Parameters]-Input__Flag_{}]]
 to specify the refinement thresholds
 
-See the descriptions of various refinement criteria `OPT__FLAG_*`
-given on this page for details.
+For details, see the descriptions of various refinement criteria `OPT__FLAG_*`
+in [[ [Runtime parameters] Refinement | [Runtime-Parameters]-Refinement ]].
 
 
 ## Compilation Options
@@ -23,7 +23,7 @@ Related options:
 
 
 ## Runtime Parameters
-[[ [Runtime parameters] Refinement | [Runtime-Parameters]-Refinement ]]
+[[ [Runtime parameters] Refinement | [Runtime-Parameters]-Refinement ]] \
 [[ [Runtime parameters] Interpolation | [Runtime-Parameters]-Interpolation ]]
 
 Other related parameters:
