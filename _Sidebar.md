@@ -31,6 +31,7 @@
    * [[Chemistry and Radiation | Chemistry-and-Radiation]]
    * [[Star Formation | Star-Formation]]
    * [[Feedback | Feedback]]
+   * [[Cosmology | Cosmology]]
 * [[Outputs | Outputs]]
 * [[Simulation Logs | Simulation-Logs]]
 * [[Data Analysis | Data-Analysis]]
