@@ -19,8 +19,8 @@ Parameters below are shown in the format: &ensp; **`Name` &ensp; (Valid Values) 
 Enable code units. One must also set exactly *three* units among
 [UNIT_L](#UNIT_L), [UNIT_M](#UNIT_M), [UNIT_T](#UNIT_T), [UNIT_V](#UNIT_V), [UNIT_D](#UNIT_D)
 (unless the compilation option [[--comoving | [Installation]-Option-List#--comoving]]
-is adopted; see [Units in Cosmological Simulations](#units-in-cosmological-simulations) for details).
-See also [Unit Consistency](#unit-consistency).
+is adopted; see [[Units in Cosmological Simulations | Units#units-in-cosmological-simulations]] for details).
+See also [[Unit Consistency | Units#unit-consistency]].
     * **Restriction:**
 It will be turned on automatically when enabling the compilation option
 [[--comoving | [Installation]-Option-List#--comoving]].
@@ -32,7 +32,7 @@ Length unit in CGS.
     * **Restriction:**
 It will be overwritten when enabling the compilation option
 [[--comoving | [Installation]-Option-List#--comoving]].
-See [Units in Cosmological Simulations](#units-in-cosmological-simulations)
+See [[Units in Cosmological Simulations | Units#units-in-cosmological-simulations]]
 for details.
 
 <a name="UNIT_M"></a>
@@ -42,7 +42,7 @@ Mass unit in CGS.
     * **Restriction:**
 It will be overwritten when enabling the compilation option
 [[--comoving | [Installation]-Option-List#--comoving]].
-See [Units in Cosmological Simulations](#units-in-cosmological-simulations)
+See [[Units in Cosmological Simulations | Units#units-in-cosmological-simulations]]
 for details.
 
 <a name="UNIT_T"></a>
@@ -52,7 +52,7 @@ Time unit in CGS.
     * **Restriction:**
 It will be overwritten when enabling the compilation option
 [[--comoving | [Installation]-Option-List#--comoving]].
-See [Units in Cosmological Simulations](#units-in-cosmological-simulations)
+See [[Units in Cosmological Simulations | Units#units-in-cosmological-simulations]]
 for details.
 
 <a name="UNIT_V"></a>
@@ -62,7 +62,7 @@ Velocity unit in CGS.
     * **Restriction:**
 It will be overwritten when enabling the compilation option
 [[--comoving | [Installation]-Option-List#--comoving]].
-See [Units in Cosmological Simulations](#units-in-cosmological-simulations)
+See [[Units in Cosmological Simulations | Units#units-in-cosmological-simulations]]
 for details.
 
 <a name="UNIT_D"></a>
@@ -72,7 +72,7 @@ Mass density unit in CGS.
     * **Restriction:**
 It will be overwritten when enabling the compilation option
 [[--comoving | [Installation]-Option-List#--comoving]].
-See [Units in Cosmological Simulations](#units-in-cosmological-simulations)
+See [[Units in Cosmological Simulations | Units#units-in-cosmological-simulations]]
 for details.
 
 
