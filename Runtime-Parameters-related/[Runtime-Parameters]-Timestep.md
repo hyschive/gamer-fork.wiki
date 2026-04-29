@@ -23,10 +23,8 @@ Parameters described on this page:
 [AUTO_REDUCE_INT_MONO_FACTOR](#AUTO_REDUCE_INT_MONO_FACTOR), &nbsp;
 [AUTO_REDUCE_INT_MONO_MIN](#AUTO_REDUCE_INT_MONO_MIN) &nbsp;
 
-
 Other related parameters:
-[[]] &nbsp;
-
+none
 
 Parameters below are shown in the format: &ensp; **`Name` &ensp; (Valid Values) &ensp; [Default Value]**
 
