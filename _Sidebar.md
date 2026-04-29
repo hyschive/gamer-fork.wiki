@@ -34,6 +34,7 @@
    * [[Star Formation | Star-Formation]]
    * [[Feedback | Feedback]]
 * [[Timestep | Timestep]]
+* [[Refinement | Refinement]]
 * [[Outputs | Outputs]]
 * [[Simulation Logs | Simulation-Logs]]
 * [[Data Analysis | Data-Analysis]]
