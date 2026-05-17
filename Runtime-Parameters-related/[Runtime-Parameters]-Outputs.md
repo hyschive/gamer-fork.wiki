@@ -243,6 +243,14 @@ Output dual-energy status (see `DE_UPDATED_BY_*` in `Macro.h`).
     * **Restriction:**
 For [[--dual | [Installation]-Option-List#--dual]] only.
 
+<a name="OPT__OUTPUT_USER_FIELD"></a>
+* #### `OPT__OUTPUT_USER_FIELD` &ensp; (0=off, 1=on) &ensp; [0]
+    * **Description:**
+Output user-defined derived fields. Edit `src/Fluid/Flu_DerivedField_User.cpp`
+or a problem-specific function (for the latter, see
+[[Add Problem Specific Functionalities | Adding-New-Simulations#vi-add-problem-specific-functionalities]]).
+    * **Restriction:**
+
 <a name="OPT__OUTPUT_MODE"></a>
 * #### `OPT__OUTPUT_MODE` &ensp; (1=const step, 2=const dt, 3=dump table) &ensp; [none]
     * **Description:**
